@@ -113,7 +113,7 @@ fun SettingsScreen(vm: ChatVM, onDone: () -> Unit) {
                 Section(S.SECTION_MODULES) {
                     SwitchRow(S.MODULE_CHATS, S.MODULE_CHATS_SUB, vm.chatsOn, { vm.setChatsEnabled(it) })
                     SwitchRow(S.MODULE_MEMORY, S.MODULE_MEMORY_SUB, vm.memoryModuleOn && vm.chatsOn, { vm.setMemoryModule(it) }, enabled = vm.chatsOn)
-                    SwitchRow(S.MEMORY_LLM, S.MEMORY_LLM_SUB, vm.memoryLlm, { vm.setMemoryLlm(it) }, enabled = vm.chatsOn && vm.memoryModuleOn)
+                    SwitchRow(S.MEMORY_LLM, S.MEMORY_LLM_SUB, vm.memoryLlm, { vm.updateMemoryLlm(it) }, enabled = vm.chatsOn && vm.memoryModuleOn)
                 }
             }
         }

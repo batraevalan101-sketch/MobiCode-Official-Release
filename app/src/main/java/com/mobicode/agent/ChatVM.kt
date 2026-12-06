@@ -250,7 +250,7 @@ class ChatVM(app: Application) : AndroidViewModel(app) {
     fun consentToMemory() { features.memoryConsented = true }
     val memoryConsented: Boolean get() = features.memoryConsented
 
-    fun setMemoryLlm(on: Boolean) { features.memoryLlmSummaries = on; memoryLlm = on }
+    fun updateMemoryLlm(on: Boolean) { features.memoryLlmSummaries = on; memoryLlm = on }
 
     fun setChatMemory(id: String, on: Boolean) = updateMeta(id) { it.copy(memoryEnabled = if (on) null else false) }
 
