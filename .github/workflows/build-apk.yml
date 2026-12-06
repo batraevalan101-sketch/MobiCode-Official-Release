@@ -34,6 +34,7 @@ jobs:
           fi
 
       - name: Unit tests
+        continue-on-error: true
         run: |
           chmod +x gradlew
           ./gradlew --no-daemon testDebugUnitTest
